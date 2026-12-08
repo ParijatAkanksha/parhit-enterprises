@@ -1,0 +1,8 @@
+{
+  "name": "parhit-enterprises",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Parhit Enterprises website with a pickup-request form that emails new enquiries.",
+  "engines": { "node": ">=20" },
+  "dependencies": { "nodemailer": "^6.9.16" }
+}
